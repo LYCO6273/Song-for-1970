@@ -1,0 +1,9 @@
+# Large local working data — not part of the public release.
+/zero/
+/work/
+/.swiftcache/
+/参考文献/
+
+# macOS / Office debris.
+.DS_Store
+~$*

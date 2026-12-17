@@ -1,0 +1,39 @@
+FONTLOG for Song for 1970
+=========================
+
+Project:    Song for 1970
+File:       SongFor1970-Regular.ttf
+Maintainer: LYCO6273 (https://github.com/LYCO6273)
+License:    SIL Open Font License 1.1 (see OFL.txt)
+
+This file follows the SIL Open Font License recommendation for documenting
+changes to a font. Song for 1970 is a modified version of Noto Serif SC;
+the original copyright notices are reproduced in OFL.txt.
+
+
+0.9.0 — 2026-12
+---------------
+
+First public release.
+
+- 7,293 encoded characters.
+- GB 2312 Hanzi coverage: 6,763 / 6,763.
+- 3,529 glyphs reconstructed from printed samples in the 1970 edition of
+  《十万个为什么》 (including 10 digits, 26 uppercase and 26 lowercase Latin
+  letters, and 95 Hanzi outside GB 2312).
+- 672 glyphs assembled from components taken from other glyphs in the book.
+- 3,092 glyphs filled from Noto Serif SC (3,029 Hanzi + 63 mixed characters).
+- Corrected the hmtx left side bearings (lsb = xMin).
+- Revised OS/2 Unicode range and code page range fields, font naming and
+  related metadata so that the font is identified correctly by current
+  systems.
+- Visual review and sample replacement: 4,077 book-derived glyphs reviewed,
+  1,020 enlarged for inspection, 253 replaced with another book sample,
+  689 replaced with Noto Serif SC, 24 previously missing characters restored.
+- A further pass through 841 unused characters and 1,338 samples brought
+  58 characters back into the font.
+
+Not yet included:
+- The source scans, the reference book plates and the build workspace are not
+  part of this repository.
+- The font has only one weight (Regular).
