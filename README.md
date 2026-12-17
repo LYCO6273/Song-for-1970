@@ -1,6 +1,6 @@
 # Song for 1970
 
-> 把一页 1970 年的书，重新排成一句话。
+> 将尘世的余温，存入你的心脏
 
 ![Song for 1970 字样](specimen/specimen.png)
 
